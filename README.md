@@ -1,3 +1,5 @@
+> **Flashcards fork** (branch `flashcards`, from 1.8.0): ships Latin Modern Math only. The other eleven fonts, their math tables and `MTFontManager`'s accessors for them are removed, which takes the package's resources from 7.1 MB to 0.8 MB. Tests that drew with TeX Gyre Termes draw with Latin Modern.
+
 # SwiftMath
 
 `SwiftMath` provides a full Swift implementation of [iosMath](https://travis-ci.org/kostub/iosMath) 
